@@ -234,7 +234,7 @@ Enter path: /root/root.txt
 
 Since `root.txt`'s content matched the `THM` marker, ClamAV flagged it as infected, `--copy` dropped it into `/home/cyrus/quarantine`, and the script's `chown` handed it to me:
 
-![](Attachments/RootFlag.png)
+![](Tryhackme/Lockdown/Attachments/RootFlag.png)
 
 ![](Attachments/RootFlag-1.png)
 
